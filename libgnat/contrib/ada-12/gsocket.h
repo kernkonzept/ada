@@ -29,7 +29,7 @@
  *                                                                          *
  ****************************************************************************/
 
-#if defined(VTHREADS) || defined(__PikeOS__) || defined(__DJGPP__) || defined(L4API_l4f)
+#if defined(VTHREADS) || defined(__PikeOS__) || defined(__DJGPP__) || defined(__l4re__)
 
 /* Sockets not supported on these platforms.  */
 #undef HAVE_SOCKETS
